@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <title>MedEvo-RL</title>
+  <defs>
+    <linearGradient id="ice" x2=".65" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#e5edf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="14" fill="url(#ice)" stroke="#d5deea"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.55">
+    <path stroke="#283e5a" d="M10.5 19a14.5 14.5 0 0 1 25-4.1m.1-5.1.4 6.1-6.1.4M37.5 29a14.5 14.5 0 0 1-25 4.1m-.1 5.1-.4-6.1 6.1-.4"/>
+    <path stroke="#2371cc" d="M9 24h9l3.5-7 4.4 14 3.4-7H39"/>
+  </g>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="408" viewBox="0 0 1200 408" role="img" aria-labelledby="title desc">
+  <title id="title">MedEvo-RL · MedAgentBench evaluation</title>
+  <desc id="desc">A frozen Qwen3.5-9B Solver attempts 320 tasks. Of these, 210 reuse stored skills. For the other 110, the Improver generates 16 candidates per workflow. Comparing the same tasks with and without skills gives a change from 65.94% to 83.95%.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".75">
+      <stop stop-color="#f0f5fd"/><stop offset=".51" stop-color="#fbfcff"/><stop offset="1" stop-color="#eef4fd"/>
+    </linearGradient>
+    <linearGradient id="active" x2="1" y2="1">
+      <stop stop-color="#f3f8ff"/><stop offset="1" stop-color="#e6f1ff"/>
+    </linearGradient>
+    <linearGradient id="bar">
+      <stop stop-color="#78b0f9"/><stop offset="1" stop-color="#3579ce"/>
+    </linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.9" fill="#7299c2" opacity=".2"/>
+    </pattern>
+    <marker id="head" markerWidth="8" markerHeight="8" orient="auto" refX="6" refY="4">
+      <path d="M1 1 6 4 1 7" fill="none" stroke="#5277a8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"/>
+    </marker>
+    <style>
+      text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#182d48;font-variant-numeric:tabular-nums}
+      .heading{font-size:24px;font-weight:670;letter-spacing:-.3px}
+      .index{font-size:17px;font-weight:680;fill:#2b5f99}
+      .title{font-size:21px;font-weight:650}
+      .small{font-size:17px;fill:#4f637c}
+      .count{font-size:17px;font-weight:620;fill:#205b9e}
+      .strong{font-size:20px;font-weight:660}
+      .card{fill:#fff;stroke:#cbd9eb;stroke-width:1.35}
+      .link{fill:none;stroke:#5277a8;stroke-width:2.1;marker-end:url(#head);stroke-linejoin:round;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect x=".75" y=".75" width="1198.5" height="406.5" rx="22" fill="url(#bg)" stroke="#d2dfef" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="406" rx="21" fill="url(#grid)"/>
+  <g fill="#dfedff">
+    <rect x="27" y="25" width="40" height="34" rx="10"/>
+    <rect x="380" y="25" width="40" height="34" rx="10"/>
+    <rect x="861" y="25" width="40" height="34" rx="10"/>
+  </g>
+  <g class="index" text-anchor="middle">
+    <text class="index" x="47" y="48">01</text>
+    <text class="index" x="400" y="48">02</text>
+    <text class="index" x="881" y="48">03</text>
+  </g>
+  <text class="heading" x="79" y="50">First attempt</text>
+  <text class="heading" x="432" y="50">Workflow memory</text>
+  <text class="heading" x="913" y="50">Paired evaluation</text>
+
+  <path class="link" d="M314 203H334Q346 203 346 191V144Q346 132 358 132H375"/>
+  <path class="link" d="M314 203H334Q346 203 346 215V257Q346 269 358 269H375"/>
+  <path class="link" d="M798 132H816Q829 132 829 145V191Q829 203 841 203H856"/>
+  <path class="link" d="M798 269H816Q829 269 829 256V215Q829 203 841 203H856"/>
+  <path class="link" d="M170 331V355Q170 370 185 370H392M792 370H1002Q1017 370 1017 355V335" stroke-dasharray="5 6"/>
+  <text x="592" y="376" class="small" text-anchor="middle">Same tasks · Same weights · Solver baseline</text>
+
+  <rect class="card" x="27" y="78" width="287" height="253" rx="17"/>
+  <text class="small" x="49" y="112">MedAgentBench</text>
+  <text x="49" y="158" font-size="37" font-weight="680" letter-spacing="-.9px">320 tasks</text>
+  <text class="small" x="49" y="186">32 clinical workflows</text>
+  <line x1="49" y1="209" x2="292" y2="209" stroke="#dfe7f2" stroke-width="1.5"/>
+  <g transform="translate(49 231)">
+    <rect width="45" height="45" rx="12" fill="url(#active)" stroke="#b4ccec"/>
+    <path d="M8 23H15L20 12 25 33 30 23H37" fill="none" stroke="#2b67ac" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text class="title" x="107" y="247">Solver</text>
+  <text class="small" x="107" y="272">Qwen3.5-9B</text>
+  <text class="small" x="49" y="309">Trace + outcome feedback</text>
+
+  <rect class="card" x="380" y="78" width="418" height="108" rx="17"/>
+  <text class="title" x="402" y="114">Reuse a skill</text>
+  <rect x="667" y="91" width="111" height="31" rx="15.5" fill="#edf4ff"/>
+  <text class="count" x="722.5" y="112.5" text-anchor="middle">210 tasks</text>
+  <text class="small" x="402" y="147">21 workflows with a stored skill</text>
+  <text class="small" x="402" y="170">One guided attempt per task</text>
+
+  <rect x="380" y="207" width="418" height="124" rx="17" fill="url(#active)" stroke="#adc9ee" stroke-width="1.35"/>
+  <text class="title" x="402" y="241">Generate new skills</text>
+  <rect x="667" y="218" width="111" height="31" rx="15.5" fill="#fff"/>
+  <text class="count" x="722.5" y="239.5" text-anchor="middle">110 tasks</text>
+  <text class="small" x="402" y="273">11 workflows · Top 3 references</text>
+  <text class="small" x="402" y="304">Improver</text>
+  <path class="link" d="M483 298H511"/>
+  <text class="count" x="524" y="304">16 candidates per workflow</text>
+
+  <rect class="card" x="861" y="78" width="312" height="253" rx="17"/>
+  <text class="small" x="883" y="117">Solver only</text>
+  <text class="strong" x="1151" y="117" text-anchor="end">65.94%</text>
+  <rect x="883" y="133" width="268" height="13" rx="6.5" fill="#edf2f9"/>
+  <rect x="883" y="133" width="176.71" height="13" rx="6.5" fill="#9cb1cb"/>
+  <text class="small" x="883" y="187">With skills</text>
+  <text class="strong" x="1151" y="187" text-anchor="end" style="fill:#185fae">83.95%</text>
+  <rect x="883" y="203" width="268" height="13" rx="6.5" fill="#edf2f9"/>
+  <rect x="883" y="203" width="224.99" height="13" rx="6.5" fill="url(#bar)"/>
+  <line x1="883" y1="239" x2="1151" y2="239" stroke="#dfe7f2" stroke-width="1.5"/>
+  <text x="883" y="286" font-size="35" font-weight="680" style="fill:#1f61a8" letter-spacing="-.75px">+18.01 pp</text>
+  <text class="small" x="883" y="312">Task success rate</text>
+</svg>

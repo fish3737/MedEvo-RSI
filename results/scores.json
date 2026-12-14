@@ -1,0 +1,57 @@
+{
+  "solver_only": {
+    "all": {
+      "solved": 65.9375,
+      "solved_sd": 2.713310496556877,
+      "process": 76.90721875,
+      "process_sd": 1.77939072881934,
+      "tasks": 320
+    },
+    "unseen": {
+      "solved": 45.0,
+      "solved_sd": 6.340441500451122,
+      "process": 62.38466666666667,
+      "process_sd": 4.502697172314536,
+      "tasks": 60
+    },
+    "seen": {
+      "solved": 70.76923076923077,
+      "solved_sd": 2.800314048567575,
+      "process": 80.25857692307692,
+      "process_sd": 1.9016776506749222,
+      "tasks": 260
+    }
+  },
+  "with_harness": {
+    "all": {
+      "solved": 83.9453125,
+      "solved_sd": 1.885798961269787,
+      "process": 89.595287109375,
+      "process_sd": 1.2476108219015398,
+      "tasks": 320
+    },
+    "unseen": {
+      "solved": 62.083333333333336,
+      "solved_sd": 5.048875741878979,
+      "process": 76.29428125,
+      "process_sd": 3.206491399128606,
+      "tasks": 60
+    },
+    "seen": {
+      "solved": 88.99038461538461,
+      "solved_sd": 1.9054090507988315,
+      "process": 92.66475,
+      "process_sd": 1.2872857895057799,
+      "tasks": 260
+    }
+  },
+  "counts": {
+    "test tasks": 320,
+    "K": 16,
+    "lost attempts": 0,
+    "tasks with written candidates": 110,
+    "candidates followed": 1760,
+    "tasks with a stored harness": 210,
+    "candidates expected": 1760
+  }
+}
