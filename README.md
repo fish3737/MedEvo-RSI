@@ -1,10 +1,10 @@
-# <img src="assets/mark.svg" width="36" height="36" alt="" align="center"> MedEvo-RL
+# <img src="assets/mark.svg" width="36" height="36" alt="" align="center"> MedEvo-RSI
 
 **Model–Harness Co-Evolution for Clinical Agents**
 
 临床智能体要查最近 24 小时的血镁值，却读到了三天前的记录。怎样让它下次避开同样的错误？
 
-MedEvo-RL 让同一个 **Qwen3.5-9B** 扮演两个角色。**Solver** 在电子病历（EHR）环境中执行任务，**Improver** 根据执行轨迹和成败反馈编写技能或工具。Solver 用同一批任务验证改动，两个角色再通过 GRPO 共同学习。
+MedEvo-RSI 让同一个 **Qwen3.5-9B** 扮演两个角色。**Solver** 在电子病历（EHR）环境中执行任务，**Improver** 根据执行轨迹和成败反馈编写技能或工具。Solver 用同一批任务验证改动，两个角色再通过 GRPO 共同学习。
 
 > 通过率：MedAgentBench **85.1%**　·　MedAgentGym **89.0%**<br>
 > 在训练未见的工作流上，两项基准的通过率分别为 **66.1%** 和 **65.2%**。

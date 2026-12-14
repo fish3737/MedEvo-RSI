@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="408" viewBox="0 0 1200 408" role="img" aria-labelledby="title desc">
-  <title id="title">MedEvo-RL · MedAgentBench evaluation</title>
+  <title id="title">MedEvo-RSI · MedAgentBench evaluation</title>
   <desc id="desc">A frozen Qwen3.5-9B Solver attempts 320 tasks. Of these, 210 reuse stored skills. For the other 110, the Improver generates 16 candidates per workflow. Comparing the same tasks with and without skills gives a change from 65.94% to 83.95%.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2=".75">

@@ -1,4 +1,4 @@
-# MedEvo-RL 单卡评测记录
+# MedEvo-RSI 单卡评测记录
 
 [项目首页](../README.md) · [逐次得分](../results/trials.csv) · [评分汇总](../results/scores.json) · [分析脚本](../scripts/analyze.py)
 
